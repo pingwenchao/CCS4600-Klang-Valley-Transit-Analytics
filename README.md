@@ -4,6 +4,7 @@
 - **Members:** CHEN SHUAIPENG (`228163`), PING WENCHAO (`226969`)
 - **Lecturer:** Ts. Dr. Raihani Mohamed (Semester 1, 2026/2027 — FSKTM, UPM)
 - **Stakeholder:** Operations Planning Manager, Prasarana Malaysia Berhad (Rapid KL)
+- **Live Interactive Dashboard (Streamlit Cloud):** [Rapid KL Ridership Dashboard](https://ccs4600-klang-valley-transit-analytics-fjrclumbe4dqnqfv8ktxhs.streamlit.app/)
 - **Datasets:**
   1. **Primary:** Daily Public Transport Ridership (`ridership_headline`) — Ministry of Transport Malaysia / [data.gov.my](https://data.gov.my/data-catalogue/ridership_headline) (CC BY 4.0)
   2. **Secondary (Integrated Weather):** Klang Valley Historical Daily Weather (Kuala Lumpur: 3.1390°N, 101.6869°E) — [Open-Meteo Archive API](https://open-meteo.com/en/docs/historical-weather-api) (CC BY 4.0)
@@ -30,8 +31,11 @@ CCS4600_PA_228163_226969/
 ├── report/
 │   ├── CCS4600_PA_Report.pdf                 # Final Pair Assignment Report (PDF, 11 pages)
 │   ├── CCS4600_PA_Report.docx                # Editable Word source of the Report
-│   ├── CCS4600_PA_Slides.pdf                 # 7-slide presentation deck (PDF; 5-min + live demo)
-│   └── CCS4600_PA_Slides.pptx                # Editable PowerPoint source of the Slides
+│   ├── CCS4600_PA_Poster.pdf                 # 1-page widescreen poster for 3–5 min presentation + live demo (PDF)
+│   ├── CCS4600_PA_Poster.png                 # High-resolution 4K poster image (PNG)
+│   ├── CCS4600_PA_Poster.pptx                # Editable 1-page PowerPoint poster (with 4-min speaker script)
+│   ├── CCS4600_PA_Slides.pdf                 # Backup 7-slide presentation deck (PDF)
+│   └── CCS4600_PA_Slides.pptx                # Backup editable PowerPoint slides
 └── requirements.txt
 ```
 
@@ -46,8 +50,9 @@ CCS4600_PA_228163_226969/
    - `klang_valley_weather_raw.csv`
 3. Click **Runtime → Restart session and run all** (all libraries are pre-installed in Google Colab; no `pip install` required). The final cell automatically exports all four dashboard input files to `data/processed/`.
 
-### 2. Launch the Interactive Dashboard Locally (Task 5 — Live Demo)
-> **Cross-platform note (macOS & Windows):** Works on both macOS and Windows (Python 3.9+, `pandas >= 2.2`). All four required inputs for the dashboard are already included under `data/processed/`.
+### 2. Launch the Interactive Dashboard (Task 5 — Live Demo)
+- **Online Live Demo (No Setup Needed):** Open [https://ccs4600-klang-valley-transit-analytics-fjrclumbe4dqnqfv8ktxhs.streamlit.app/](https://ccs4600-klang-valley-transit-analytics-fjrclumbe4dqnqfv8ktxhs.streamlit.app/) directly in any browser (also accessible via the QR code on `report/CCS4600_PA_Poster.pdf`).
+- **Local Execution (macOS & Windows):** Works on both macOS and Windows (Python 3.9+, `pandas >= 2.2`). All four required inputs for the dashboard are already included under `data/processed/`.
 
 First, navigate into the unzipped project root (`cd CCS4600_PA_228163_226969`), then run:
 
